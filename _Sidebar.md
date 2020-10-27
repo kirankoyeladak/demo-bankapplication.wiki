@@ -1,2 +1,2 @@
 * [home](home)
-* [abous us](abous us)
+* [about us](aboutus)
